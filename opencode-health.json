@@ -1,0 +1,77 @@
+{
+  "profile_directory": ".opencode",
+  "agents": {
+    "quant-desk": {
+      "mode": "primary",
+      "permissions": {
+        "bash": "deny",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    },
+    "quant-backtester": {
+      "mode": "all",
+      "permissions": {
+        "bash": "ask",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    },
+    "quant-researcher": {
+      "mode": "all",
+      "permissions": {
+        "bash": "deny",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    },
+    "quant-risk-reviewer": {
+      "mode": "all",
+      "permissions": {
+        "bash": "deny",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    },
+    "quant-skeptic": {
+      "mode": "all",
+      "permissions": {
+        "bash": "deny",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    },
+    "quant-tutor": {
+      "mode": "all",
+      "permissions": {
+        "bash": "deny",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    }
+  },
+  "commands": [
+    "backtest",
+    "critique",
+    "data-check",
+    "explain",
+    "learn",
+    "quiz",
+    "risk-report",
+    "strategy-spec",
+    "trade-journal",
+    "walkforward"
+  ],
+  "skills": [
+    "quant-data-quality",
+    "quant-honest-backtest",
+    "quant-learning",
+    "quant-paper-journal",
+    "quant-risk-review",
+    "quant-strategy-spec"
+  ],
+  "root_files": [
+    "opencode.json",
+    "AGENTS.md"
+  ]
+}

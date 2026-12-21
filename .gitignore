@@ -10,3 +10,6 @@ results/
 .ipynb_checkpoints/
 
 !assets/*.png
+
+# Project-local diagnostic runtime
+.opencode-runtime/

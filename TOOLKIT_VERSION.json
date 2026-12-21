@@ -1,0 +1,9 @@
+{
+  "repository": "awesome-claude-trading",
+  "maintenance_version": "1.0.0",
+  "maintenance_protocol": 1,
+  "verified_opencode": "1.19.6",
+  "npm_package": "opencode-ai@1.19.6",
+  "python_ci": "3.12",
+  "node_ci": "22"
+}
